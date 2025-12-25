@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merry Christmas Ragini 🎄</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<section class="page active" id="page1">
+  <h1 class="glow">🎄 Merry Christmas 🎄</h1>
+  <p class="glow-text">A small surprise just for you ❤️</p>
+  <button onclick="clickSound(); nextPage()">Start ✨</button>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" id="page2">
+  <h1 class="glow">❤️ Find the Heart</h1>
+  <p class="glow-text">One box hides your gift</p>
+
+  <div class="grid">
+    <div class="box" onclick="check(this)">🎁</div>
+    <div class="box" onclick="check(this)">🎁</div>
+    <div class="box" onclick="check(this)">🎁</div>
+    <div class="box" onclick="check(this)">🎁</div>
+    <div class="box" onclick="check(this)">🎁</div>
+    <div class="box" onclick="check(this)">🎁</div>
+  </div>
+
+  <p id="result" class="glow-text"></p>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="page3">
+  <h1 class="glow">🎁 Surprise 🎁</h1>
+  <p class="glow-text">
+    Ei Christmas ta tomar life‑e<br>
+    anek hasi, shanti ar bhalo moments niye asuk ❤️<br><br>
+    Tumi jemon special,<br>
+    ei wish‑tao temon special ✨
+  </p>
+</section>
+
+<!-- 🔊 SOUNDS -->
+<audio id="clickSound" preload="auto">
+  <source src="https://www.soundjay.com/buttons/sounds/button-16.mp3">
+</audio>
+
+<audio id="correctSound" preload="auto">
+  <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3">
+</audio>
+
+<audio id="wrongSound" preload="auto">
+  <source src="https://www.soundjay.com/buttons/sounds/button-10.mp3">
+</audio>
+
+<audio id="finalSound" preload="auto">
+  <source src="https://www.soundjay.com/misc/sounds/magic-chime-01.mp3">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>

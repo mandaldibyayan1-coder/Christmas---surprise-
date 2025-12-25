@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🌈 Animated Background */
+body {
+  height: 100vh;
+  overflow: hidden;
+  color: white;
+  background: linear-gradient(
+    -45deg,
+    #ff004c,
+    #ff8c00,
+    #00c9ff,
+    #7f00ff
+  );
+  background-size: 400% 400%;
+  animation: bgMove 10s ease infinite;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Pages */
+.page {
+  display: none;
+  height: 100vh;
+  padding: 20px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.page.active {
+  display: flex;
+}
+
+h1 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* ✨ Glow text */
+.glow {
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+.glow-text {
+  animation: glowSoft 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px white; }
+  to { text-shadow: 0 0 30px gold; }
+}
+
+@keyframes glowSoft {
+  from { text-shadow: 0 0 5px white; }
+  to { text-shadow: 0 0 15px gold; }
+}
+
+/* Buttons */
+button {
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: none;
+  background: gold;
+  color: black;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* 🎮 Game Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.box {
+  width: 90px;
+  height: 90px;
+  font-size: 32px;
+  background: rgba(255,255,255,0.25);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: scale(1.1);
+}
